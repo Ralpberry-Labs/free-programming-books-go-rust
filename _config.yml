@@ -1,0 +1,6 @@
+title: "Free Go and Rust Books: Legally Free Golang and Rust Programming Books and Guides"
+description: "Free Go and Rust books, legally free: curated list of free Golang and Rust programming books, official docs-books and guides, from beginner to advanced, with reading paths for testing, concurrency, async, embedded, web services and performance."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
